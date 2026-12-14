@@ -14,7 +14,7 @@ async def on_message(message):
     if message.author == client.user:
         return
     if message.content.startswith('merhaba'):
-        await message.channel.send(f'Merhaba {message.author.display_name}! ben bir botum!')
+        await message.channel.send(f'Merhaba {message.author.display_name}! ben Denizin botuyum!')
     elif  message.content.startswith('$heh'):
         if len(message.content) > 4:
             count_heh = int(message.content[4:])
